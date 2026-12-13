@@ -79,8 +79,13 @@ def get_agent():
 
 def run_agent(session_id: str, user_message: str) -> dict:
     try:
+        # llm = ChatGroq(
+        #     model="llama-3.3-70b-versatile",
+        #     temperature=0.3,
+        #     groq_api_key=os.getenv("GROQ_API_KEY")
+        # )
         llm = ChatGroq(
-            model="llama-3.3-70b-versatile",
+            model=os.getenv("GROQ_MODEL", "openai/gpt-oss-120b"),
             temperature=0.3,
             groq_api_key=os.getenv("GROQ_API_KEY")
         )

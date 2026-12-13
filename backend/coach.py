@@ -63,7 +63,7 @@ WHAT TO AVOID: [1 specific mistake to avoid given this deal's profile]"""
 
     try:
         resp = client.chat.completions.create(
-            model="llama-3.3-70b-versatile",
+            model=os.getenv("GROQ_MODEL", "openai/gpt-oss-120b"),
             messages=[{"role": "user", "content": prompt}],
             max_tokens=450
         )
