@@ -1,8 +1,15 @@
 # backend/db.py
 import os
+from dotenv import load_dotenv
 from sqlalchemy import create_engine, text
 
-engine = create_engine("postgresql://postgres:postgres123@localhost:5432/postgres", pool_pre_ping=True)
+load_dotenv()
+
+DATABASE_URL = os.getenv("DATABASE_URL")
+if not DATABASE_URL:
+    raise RuntimeError("DATABASE_URL is not set")
+
+engine = create_engine(DATABASE_URL, pool_pre_ping=True)
 
 def get_all_deals():
     with engine.connect() as conn:
