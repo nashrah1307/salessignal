@@ -10,3 +10,8 @@ langchain-core
 langchain-groq
 langgraph
 groq
+numpy==2.4.4
+pandas==3.0.2
+scikit-learn==1.8.0
+shap==0.51.0
+xgboost==3.2.0
