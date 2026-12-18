@@ -1,6 +1,6 @@
 // frontend/src/App.jsx
 import { BrowserRouter, Routes, Route, Link } from "react-router-dom";
-import PipelineHealth  from "./Pages/PipelineHealth.jsx";
+import PipelineHealth  from "./pages/PipelineHealth.jsx";
 import DealDetail      from "./Pages/DealDetail.jsx";
 import Benchmarking    from "./Pages/Benchmarking.jsx";
 import RevenueForecast from "./Pages/RevenueForecast.jsx";

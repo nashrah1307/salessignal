@@ -17,3 +17,8 @@ frontend/.dist/
 # IDE
 .vscode/
 *.log
+
+neon:
+connection pooling off: postgresql://neondb_owner:npg_4EY3fWLZKrnA@ep-nameless-block-biid9180.c-5.ap-southeast-1.aws.neon.tech/neondb?sslmode=require&channel_binding=require
+
+connection pooling on: postgresql://neondb_owner:npg_4EY3fWLZKrnA@ep-nameless-block-biid9180-pooler.c-5.ap-southeast-1.aws.neon.tech/neondb?sslmode=require&channel_binding=require
