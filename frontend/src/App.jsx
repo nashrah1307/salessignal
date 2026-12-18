@@ -1,10 +1,10 @@
 // frontend/src/App.jsx
 import { BrowserRouter, Routes, Route, Link } from "react-router-dom";
 import PipelineHealth  from "./pages/PipelineHealth.jsx";
-import DealDetail      from "./Pages/DealDetail.jsx";
-import Benchmarking    from "./Pages/Benchmarking.jsx";
-import RevenueForecast from "./Pages/RevenueForecast.jsx";
-import Chat from "./Pages/Chat.jsx";
+import DealDetail      from "./pages/DealDetail.jsx";
+import Benchmarking    from "./pages/Benchmarking.jsx";
+import RevenueForecast from "./pages/RevenueForecast.jsx";
+import Chat from "./pages/Chat.jsx";
 
 export default function App() {
   return (
