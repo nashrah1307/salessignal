@@ -2,7 +2,7 @@
 import os
 from sqlalchemy import create_engine, text
 
-engine = create_engine("postgresql://postgres:postgres123@localhost:5432/postgres")
+engine = create_engine("postgresql://postgres:postgres123@localhost:5432/postgres", pool_pre_ping=True)
 
 def get_all_deals():
     with engine.connect() as conn:

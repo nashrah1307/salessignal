@@ -2,23 +2,11 @@ fastapi
 uvicorn
 sqlalchemy
 psycopg2-binary
-openai
 python-dotenv
-xgboost
-shap
-pandas
-numpy
-scikit-learn
-langchain
-langchain-openai
-langchain-community
-faiss-cpu
+pydantic
 apscheduler
-
-# DATABASE_URL=
-# GROQ_API_KEY=
-# SMTP_HOST=smtp.gmail.com
-# SMTP_PORT=587
-# SMTP_USER=your@gmail.com
-# SMTP_PASSWORD=your_app_password
-# SECRET_KEY=your_secret_key
+langchain
+langchain-core
+langchain-groq
+langgraph
+groq
