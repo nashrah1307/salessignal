@@ -1,7 +1,7 @@
 // frontend/src/pages/Chat.jsx
 import { useState, useRef, useEffect } from "react";
 
-const BASE = "http://localhost:8001";
+const BASE = import.meta.env.VITE_API_URL || "http://localhost:8001";
 const SESSION_ID = "session_" + Math.random().toString(36).substr(2, 9);
 
 export default function Chat() {
