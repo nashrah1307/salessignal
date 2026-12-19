@@ -13,3 +13,12 @@ body {
 a {
   text-decoration: none;
 }
+
+.md > :last-child { margin-bottom: 0; }
+.md p { margin: 0 0 8px; }
+.md h1, .md h2, .md h3 { font-size: 14px; margin: 10px 0 6px; color: #1F4E79; }
+.md ul, .md ol { margin: 4px 0 8px 20px; }
+.md table { border-collapse: collapse; margin: 8px 0; font-size: 12px; }
+.md th, .md td { border: 1px solid #d0d7de; padding: 5px 8px; text-align: left; vertical-align: top; }
+.md th { background: #EBF3FB; }
+.md code { background: #f0f0f0; padding: 1px 4px; border-radius: 3px; }

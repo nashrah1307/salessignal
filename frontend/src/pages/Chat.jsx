@@ -1,5 +1,7 @@
 // frontend/src/pages/Chat.jsx
 import { useState, useRef, useEffect } from "react";
+import ReactMarkdown from "react-markdown";
+import remarkGfm from "remark-gfm";
 
 const BASE = import.meta.env.VITE_API_URL || "http://localhost:8001";
 const SESSION_ID = "session_" + Math.random().toString(36).substr(2, 9);
@@ -85,10 +87,26 @@ export default function Chat() {
               color: msg.role === "user" ? "white" : "#333",
               border: msg.role === "user" ? "none" : "1px solid #e0e0e0",
               fontSize: "13px",
-              lineHeight: "1.6",
-              whiteSpace: "pre-wrap"
+              lineHeight: "1.6"
             }}>
-              {msg.text}
+              {msg.role === "assistant" ? (
+                <div className="md">
+                  <ReactMarkdown
+                    remarkPlugins={[remarkGfm]}
+                    components={{
+                      table: (props) => (
+                        <div style={{ overflowX: "auto" }}>
+                          <table {...props} />
+                        </div>
+                      ),
+                    }}
+                  >
+                    {msg.text}
+                  </ReactMarkdown>
+                </div>
+              ) : (
+                msg.text
+              )}
             </div>
           </div>
         ))}
